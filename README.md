@@ -1,100 +1,108 @@
-# Personal Portfolio
+# Portafolio personal
 
-## About
+## Acerca de
 
-This is my personal developer portfolio, created to showcase my profile, technical skills, projects, and the technologies I have been learning throughout my web development journey.
+Este es mi portafolio personal de desarrollo web, creado para presentar mi perfil profesional, mis habilidades técnicas, los proyectos que he desarrollado y las tecnologías que he incorporado durante mi formación.
 
-The portfolio was built from scratch using **HTML, CSS, and JavaScript**, with a focus on semantic structure, responsive design, accessibility, and clean, maintainable code.
+El sitio fue desarrollado desde cero utilizando **HTML5, CSS3 y JavaScript**, aplicando buenas prácticas de desarrollo, estructura semántica, diseño responsivo, accesibilidad y manipulación del DOM.
 
-## Technologies Used
+Actualmente, el portafolio se encuentra en evolución, acompañando mi proceso de formación como desarrollador web.
 
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-- **Git**
-- **GitHub**
+## Tecnologías utilizadas
 
-## Skills Demonstrated
+- **HTML5:** estructura y organización semántica del contenido.
+- **CSS3:** diseño, estilos y adaptación a diferentes dispositivos.
+- **JavaScript:** interactividad y manipulación del DOM.
+- **Git:** control de versiones.
+- **GitHub:** alojamiento y administración del repositorio.
+- **GitHub Pages:** publicación del sitio web.
 
-### HTML
+## Habilidades demostradas
 
-- Semantic HTML
-- Structure using `header`, `nav`, `main`, `section`, `article`, and `footer`
-- Internal page navigation using anchor links
-- Accessibility-oriented HTML attributes
-- Use of `aria-label`
-- Use of `aria-expanded`
-- Use of `aria-controls`
-- Clear and maintainable HTML structure
+### HTML5
 
-### CSS
+- HTML semántico.
+- Uso de etiquetas `header`, `nav`, `main`, `section`, `article` y `footer`.
+- Navegación interna mediante enlaces de anclaje.
+- Atributos orientados a la accesibilidad.
+- Uso de `aria-label`, `aria-expanded` y `aria-controls`.
+- Organización clara y mantenible del código HTML.
 
-- Responsive web design
-- **Mobile First** approach
-- Media queries
-- Flexbox
-- CSS Grid
-- Spacing and typography
-- Responsive navigation
-- `hover` and `focus` states
-- CSS transitions
-- Card-based layouts
-- Responsive image sizing
-- Mobile, tablet, and desktop adaptations
+### CSS3
+
+- Diseño responsivo.
+- Enfoque **Mobile First**.
+- Consultas de medios (`media queries`).
+- Flexbox.
+- CSS Grid.
+- Espaciado y tipografía.
+- Navegación adaptable.
+- Estados `hover` y `focus`.
+- Transiciones CSS.
+- Diseño de componentes y tarjetas.
+- Adaptación de imágenes a diferentes tamaños de pantalla.
 
 ### JavaScript
 
-- DOM manipulation
-- Element selection using `querySelector`
-- Event listeners with `addEventListener`
-- Use of `DOMContentLoaded`
-- Handling `click` events
-- Use of `classList`
-- Dynamically adding and removing CSS classes
-- Reading and modifying HTML attributes
-- Responsive hamburger menu functionality
-- Opening and closing the navigation menu
-- Closing the menu when clicking outside of it
-- Managing the menu state when resizing the window
+- Manipulación del DOM.
+- Selección de elementos mediante `querySelector`.
+- Gestión de eventos con `addEventListener`.
+- Uso de `DOMContentLoaded`.
+- Gestión de eventos `click`.
+- Uso de `classList`.
+- Incorporación y eliminación dinámica de clases CSS.
+- Lectura y modificación de atributos HTML.
+- Desarrollo de un menú de navegación interactivo.
+- Apertura y cierre del menú hamburguesa.
+- Cierre del menú al hacer clic fuera de él.
+- Gestión del estado del menú al cambiar el tamaño de la ventana.
 
-## Responsive Design
+## Diseño responsivo
 
-The portfolio was developed following a **Mobile First** approach.
+El portafolio fue desarrollado siguiendo un enfoque **Mobile First**, priorizando inicialmente la experiencia en dispositivos móviles y adaptando posteriormente la presentación a pantallas de mayor tamaño.
 
-The navigation adapts according to the screen size:
+La navegación se adapta según el dispositivo:
 
-- **Mobile:** hamburger menu with a horizontally displayed collapsible navigation.
-- **Tablet:** navigation links are displayed horizontally without the hamburger button.
-- **Desktop:** navigation links are displayed horizontally without the hamburger button.
+- **Móviles:** menú hamburguesa con navegación desplegable.
+- **Tabletas:** enlaces de navegación distribuidos horizontalmente.
+- **Escritorio:** navegación horizontal visible permanentemente.
 
-The rest of the portfolio also adapts its layout to different screen sizes, including the technologies, projects, and personal information sections.
+El resto del sitio también adapta su estructura y presentación a diferentes resoluciones, incluyendo las secciones de tecnologías, proyectos e información personal.
 
-## Accessibility
+## Accesibilidad
 
-Accessibility was considered during the development of the navigation system.
+Durante el desarrollo se tuvieron en cuenta aspectos de accesibilidad, especialmente en la navegación del sitio.
 
-The hamburger menu button uses ARIA attributes to communicate its state to assistive technologies:
+El botón del menú hamburguesa utiliza atributos ARIA para comunicar su estado a las tecnologías de asistencia:
 
 - `aria-label`
 - `aria-expanded`
 - `aria-controls`
 
-Focus states were also included to improve keyboard navigation.
+También se incorporaron estados de enfoque (`focus`) para facilitar la navegación mediante el teclado.
 
-## Projects
+## Proyectos
 
-The portfolio includes some of the projects I developed throughout my web development training, including projects created as part of **The Odin Project**.
+El portafolio reúne proyectos desarrollados durante mi formación en programación, incluyendo ejercicios y aplicaciones de **The Odin Project** y **Coderhouse**.
 
-Each project demonstrates different concepts and skills acquired throughout my learning process.
+Entre ellos se encuentran:
 
-## Development
+- **Piedra, Papel o Tijera:** juego interactivo desarrollado con JavaScript, con selección de opciones, gestión de rondas y sistema de puntuación.
+- **Etch-a-Sketch:** aplicación de dibujo con generación dinámica de cuadrículas, manipulación del DOM y eventos.
+- **FB Game Store - Simulador de Stock:** aplicación desarrollada con JavaScript para gestionar productos e inventario de una tienda de videojuegos y tecnología.
 
-This project was developed as part of my journey toward becoming a **Junior Web Developer**.
+Cada proyecto representa una instancia de aprendizaje y aplicación práctica de los conceptos incorporados durante mi formación. Algunos continúan en desarrollo.
 
-The portfolio will continue to evolve as I learn new technologies, improve my existing projects, and gain more experience.
+## Desarrollo y formación
 
-## Author
+Este portafolio forma parte de mi camino para convertirme en **desarrollador web junior**.
+
+Actualmente me encuentro ampliando mis conocimientos de desarrollo web mediante la práctica, la realización de proyectos personales y mi formación en **Coderhouse**, donde estoy cursando el trayecto de desarrollo Full Stack.
+
+El proyecto continuará evolucionando a medida que incorpore nuevos conocimientos, tecnologías y mejoras en mis trabajos.
+
+## Autor
 
 **Franco Ariel Brasa**
 
-Junior Web Developer in Training
+Desarrollador web en formación.
